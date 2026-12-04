@@ -166,7 +166,7 @@ var obj = {
 	"Inta Parakaa NeeVeduta Palukutaku",
         "Deva Deva Kalayamithe Charanambuja",
 	"Sarasuda EeVela",
-	"Sree Maha GanaPathi RavaaTu Mam"
+	"Sree Maha GanaPathi RavaaTu Mam",
       ],
       "notes": {
         "aarohana": "S R1 G3 M1 P D1 N3 S",
