@@ -46,6 +46,7 @@ var obj = {
 	"Chakkani Raja Marga mundaga",
 	"Rama NeeYeda Prema RahituLaKu",
 	"Chitra RatnaMaya Sesha Talpa Mandu",
+        "Rama Nee SamaaNa Mevaru",
       ],
       "notes": {
         "aarohana":  "S R2 G2 M1 P D2 N2 S",
@@ -148,6 +149,7 @@ var obj = {
       "name": "gowla",
       "kritis": [
         "DuduKooGala Ninne DoraKoduKu",
+        "Tyagaraja PaalayAshu MaaM".
       ],
       "notes": {
         "aarohana": "S R1 M1 P N3 S",
@@ -224,6 +226,7 @@ var obj = {
       "kritis": [
         "Ninne Nammithi Nayyaa Sree Rama",
         "Paamara Jana Paalini Paahi BruhannaYaki",
+        "NeeVida UndaNai Madi SooDiYa MainDaNai",
       ],
       "notes": {
         "aarohana": "S R2 G2 M2 P D1 N3 S",
@@ -438,6 +441,7 @@ var obj = {
 	"NenaRunchaRa NaPaiNi Chala",
 	"Vegame GaaVa Ravyya Bhogi Sayana Rangayya",
 	"Bratu Kantaa ChinTe JeeviKi Manasa",
+        "Evari BOdhanaVini EelaGu jEsEvurA",
       ],
       "notes": {
         "aarohana": "S R2 G2 M1 D2 S",
@@ -971,6 +975,7 @@ var obj = {
 	"Entani VeduDuRa MroKkenuRa KonTaiNa Manavini",
         "Taavaka Namaani Subhadani PrajaPaani",
         "IntakaTe Bhakthi Vaatsalyam EntaYu TaguNammaa",
+        "Tulasee Bilva MalliKaaDi JalaJaa",
       ],
       "notes": {
         "aarohana": "S R2 M1 P N2 S ",
