@@ -149,7 +149,7 @@ var obj = {
       "name": "gowla",
       "kritis": [
         "DuduKooGala Ninne DoraKoduKu",
-        "Tyagaraja PaalayAshu MaaM".
+        "Tyagaraja PaalayAshu MaaM",
       ],
       "notes": {
         "aarohana": "S R1 M1 P N3 S",
